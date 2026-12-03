@@ -1,0 +1,295 @@
+{
+  "version": "0.3",
+  "kind": "app",
+  "generatedAt": "2026-12-02T14:37:14.461Z",
+  "item": {
+    "title": "Asignaciones de Cuadrillas – Acequias y Canales de Riego",
+    "subtitle": "Gestión de requerimientos de mantenimiento en Tungurahua"
+  },
+  "map": {
+    "type": "webmap",
+    "path": "./map.json"
+  },
+  "app": {
+    "template": "nova-app",
+    "preset": "analysis",
+    "showHeader": true,
+    "theme": {
+      "mode": "dark",
+      "accent": "orange",
+      "design": {
+        "schemaVersion": 1,
+        "id": "instrument",
+        "name": "Instrument",
+        "source": {
+          "kind": "built-in"
+        },
+        "sourceSha256": "6b255b9acdca2f5520b20bfc5e9df1b8795bde5181100ccd83543fa348c9c28e",
+        "guidance": "# Instrument\n\n## Overview\n\nFor apps that watch things: sensors, telemetry, asset monitoring, operations rooms, energy and networks. The reader keeps it open all day and trusts it because nothing in it is decoration. A lab instrument kept by careful people.\n\n## Colors\n\nGraphite in three steps of lightness in dark mode, warm paper in light mode, with one amber. Amber is for what was measured and for the one primary control: every figure is amber. Information blue marks an instrument's state where the design states it. The ground is neutral so status colors read at full strength.\n\n## Typography\n\nA system sans at a medium weight for everything a person reads, and a monospace for everything an instrument measured: readings, counts and chart values. A number without a unit or a time is not a reading. Content a behavior draws inherits the page's font and size.\n\n## Layout\n\nFavor docked panels on both sides when live readings and selected-asset details each need their own persistent space.\n\n## Elevation & Depth\n\nNo shadow, glow or blur. Depth is the step between the three surface tones and a one-pixel rule.\n\n## Shapes\n\nModerate round corners on blocks and controls; chips stay fully round.\n\n## Components\n\n- **KPI:** live readings with unit and time, in the monospace figure face; a `target` gives a gauge.\n- **List:** assets or sensors ordered by state, with the last reading as the subtitle; a `trend` shows a reading over time.\n- **Selector:** chips for a category or a level; `steps` for an ordered sequence such as dates or phases.\n- **Chart:** sorted bars to rank, a donut only for parts of one whole.\n- **Buttons:** one primary action in a panel, labeled with a short verb.\n\n## Map\n\nA dark gray basemap in dark mode. Assets are points colored by state, with the status colors; keep the legend to the states in use.\n\n## Do's and Don'ts\n\n- Do give every reading a unit and a time.\n- Do keep amber for measured values and the primary action.\n- Don't add a glow, a gradient or a floating card.\n- Don't show a reading that is stale without saying so.",
+        "tokens": {
+          "light": {
+            "background": "#f4f2ed",
+            "surface": "#fbfaf6",
+            "surfaceRaised": "#eae7e0",
+            "foreground": "#1c1915",
+            "foregroundMuted": "#5d574f",
+            "border": "#d5d0c6",
+            "accent": "#8a5a00",
+            "accentHover": "#794f00",
+            "accentActive": "#694400",
+            "accentLabel": "#ffffff",
+            "info": "#1f6fb5"
+          },
+          "dark": {
+            "background": "#0d1013",
+            "surface": "#15191c",
+            "surfaceRaised": "#1e2327",
+            "foreground": "#eceff2",
+            "foregroundMuted": "#9da2a8",
+            "border": "#2d3135",
+            "accent": "#f7b83d",
+            "accentHover": "#f8c154",
+            "accentActive": "#f9c96c",
+            "accentLabel": "#1c0e00",
+            "success": "#61cb7c",
+            "danger": "#f66d67",
+            "info": "#6ebcfc"
+          },
+          "typography": {
+            "fontFamily": "\"Segoe UI\", \"Helvetica Neue\", Arial, \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+            "bodySize": 13,
+            "headingSize": 14,
+            "titleSize": 22,
+            "lineHeight": 1.45,
+            "titleWeight": 500,
+            "titleLetterSpacing": -0.03
+          },
+          "spacing": {
+            "gap": 10,
+            "padding": 16
+          },
+          "radius": 8,
+          "overlay": {
+            "opacity": 0.97,
+            "blur": 0
+          },
+          "chart": {
+            "light": [
+              "#8a5a00",
+              "#616bbf",
+              "#578429",
+              "#a25491",
+              "#268769",
+              "#cf6965",
+              "#00829a",
+              "#4f0d00"
+            ],
+            "dark": [
+              "#f7b83d",
+              "#8f9cf5",
+              "#8ea43d",
+              "#e490d0",
+              "#63c98e",
+              "#f98e88",
+              "#29d5e4",
+              "#9f6532"
+            ]
+          },
+          "style": {
+            "panels": "rail",
+            "figures": "mono",
+            "figureTone": "accent"
+          }
+        }
+      },
+      "overrides": {
+        "dark": {
+          "background": "#000000",
+          "surface": "#0d0d0d",
+          "surfaceRaised": "#171717",
+          "foreground": "#f5f5f5",
+          "foregroundMuted": "#c6c6c6",
+          "border": "#343434",
+          "accent": "#f59e0b",
+          "accentHover": "#fbbf24",
+          "accentActive": "#d97706",
+          "accentLabel": "#171717",
+          "success": "#3fb950",
+          "warning": "#f59e0b",
+          "danger": "#f85149",
+          "info": "#38bdf8",
+          "chrome": "#0d0d0d",
+          "chromeText": "#f5f5f5",
+          "chromeAccent": "#f59e0b"
+        },
+        "typography": {
+          "bodySize": 15,
+          "headingSize": 19,
+          "titleSize": 26,
+          "lineHeight": 1.45,
+          "titleWeight": 650
+        },
+        "spacing": {
+          "gap": 12,
+          "padding": 16
+        },
+        "radius": 12,
+        "overlay": {
+          "opacity": 0.94,
+          "blur": 12
+        },
+        "style": {
+          "panels": "rail",
+          "edges": "hairline",
+          "depth": "flat",
+          "titles": "plain",
+          "figures": "mono",
+          "figureTone": "accent"
+        }
+      }
+    },
+    "layout": {
+      "header": {
+        "hidden": false,
+        "height": "184px",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "crew-kpis",
+            "title": "Indicadores operativos"
+          }
+        ]
+      },
+      "left": {
+        "hidden": false,
+        "width": "440px",
+        "title": "Filtrar datos por",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "crew-browser",
+            "title": "Filtros y registros"
+          }
+        ]
+      }
+    },
+    "layoutMode": "docked",
+    "widgets": [
+      {
+        "id": "crew-home",
+        "type": "home",
+        "slot": "top-right",
+        "config": {}
+      },
+      {
+        "id": "crew-scale",
+        "type": "scaleBar",
+        "slot": "bottom-right",
+        "config": {}
+      },
+      {
+        "id": "default-legend",
+        "type": "legend",
+        "slot": "bottom-left",
+        "config": {}
+      },
+      {
+        "id": "default-layer-list",
+        "type": "layerList",
+        "slot": "top-right",
+        "config": {}
+      },
+      {
+        "id": "default-basemap-gallery",
+        "type": "basemapGallery",
+        "slot": "top-right",
+        "config": {}
+      }
+    ],
+    "interactions": [],
+    "behaviors": [
+      {
+        "id": "crew-assignment-workspace",
+        "label": "Filtros múltiples, lista, edición y enfoque de tramos",
+        "bundlePath": "./runtime/behaviors/crew-assignment-workspace-7bdacbc57bee8370.js",
+        "sourceSha256": "7bdacbc57bee8370ea0bd64940652ee43ece56e6b15f0cedb5dba9884c94a7ea",
+        "modulePaths": [
+          "esri/Graphic"
+        ],
+        "config": {
+          "layerId": "1a20e9889e2-layer-63",
+          "fields": [
+            {
+              "name": "NOMBRE",
+              "label": "Nombre",
+              "icon": "label"
+            },
+            {
+              "name": "ESTADO",
+              "label": "Estado",
+              "icon": "gauge"
+            },
+            {
+              "name": "REQUERIMIE",
+              "label": "Requerimiento",
+              "icon": "clipboard"
+            },
+            {
+              "name": "esritask_assignee",
+              "label": "Personal asignado",
+              "icon": "user"
+            },
+            {
+              "name": "esritask_status",
+              "label": "Estado del requerimiento",
+              "icon": "clock"
+            },
+            {
+              "name": "LEYENDA",
+              "label": "Estructura",
+              "icon": "layers"
+            },
+            {
+              "name": "ESTRUCTU_1",
+              "label": "Estructura complementaria",
+              "icon": "collection"
+            }
+          ]
+        },
+        "mounts": [
+          "crew-kpis",
+          "crew-browser"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-02T15:26:16.067Z"
+      }
+    ]
+  },
+  "nova": {
+    "basename": "1d90515c-5393-4ff7-8cc4-e1933251d1c0",
+    "presentationMode": "app",
+    "ownedGraphicsLayerIds": [],
+    "origin": {
+      "portalUrl": "https://glxecuador.maps.arcgis.com",
+      "mapId": "output-e689caa7-7a7c-40a1-a432-486e9c7023ba",
+      "mapName": "New Conversation",
+      "viewMode": "2d",
+      "capturedAt": "2026-12-02T14:48:42.131Z",
+      "sourceItem": {
+        "itemId": "98e7157c75c541b29b08913aa7d08813",
+        "portalUrl": "https://glxecuador.maps.arcgis.com"
+      }
+    },
+    "sourceSelection": {
+      "mode": "all"
+    },
+    "unsupportedLayers": [],
+    "degradedFeatures": [],
+    "notes": [
+      "Opened from portal item 98e7157c75c541b29b08913aa7d08813 at https://glxecuador.maps.arcgis.com/sharing/rest."
+    ]
+  }
+}

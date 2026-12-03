@@ -1,0 +1,15 @@
+{
+  "kind": "arcgis-nova-deployable-app",
+  "version": "0.1",
+  "generatedAt": "2026-12-02T14:48:42.131Z",
+  "title": "Asignaciones de Cuadrillas – Acequias y Canales de Riego",
+  "authMode": "public",
+  "entry": "index.html",
+  "sourceAppPath": "outputs/apps/2026-12-02T14-37-14-1d90515c-5393-4ff7-8cc4-e1933251d1c0/index.html",
+  "files": {
+    "app": "app.json",
+    "map": "map.json",
+    "runtime": "app.js",
+    "auth": "standalone-auth.js"
+  }
+}

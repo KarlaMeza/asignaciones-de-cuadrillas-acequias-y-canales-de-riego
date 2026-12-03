@@ -1,0 +1,2506 @@
+{
+  "operationalLayers": [
+    {
+      "id": "1a20e663f04-layer-2",
+      "title": "Límites administrativos",
+      "visibility": true,
+      "layers": [
+        {
+          "id": "1a20e66414d-layer-3",
+          "title": "Parroquias",
+          "url": "https://services3.arcgis.com/PYyU96woLS4j2PN8/arcgis/rest/services/Acequias_y_canales_de_riego_Tungurahua/FeatureServer/3",
+          "visibility": true,
+          "itemId": "d001e2f43a754588a21ab61d49c0cecc",
+          "layerType": "ArcGISFeatureLayer",
+          "layerDefinition": {
+            "minScale": 229163.902177,
+            "maxScale": 9926.574146,
+            "fieldConfigurations": [
+              {
+                "name": "DPA_VALOR",
+                "fieldFormat": {
+                  "type": "number",
+                  "useGrouping": "never"
+                }
+              },
+              {
+                "name": "population",
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 6,
+                  "minimumFractionDigits": 6,
+                  "useGrouping": "never"
+                }
+              },
+              {
+                "name": "area_km2",
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 6,
+                  "minimumFractionDigits": 6,
+                  "useGrouping": "never"
+                }
+              },
+              {
+                "name": "density",
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 6,
+                  "minimumFractionDigits": 6,
+                  "useGrouping": "never"
+                }
+              },
+              {
+                "alias": "SHAPE__Length",
+                "name": "Shape__Length",
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 6,
+                  "minimumFractionDigits": 6,
+                  "useGrouping": "never"
+                }
+              },
+              {
+                "alias": "SHAPE__Area",
+                "name": "Shape__Area",
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 6,
+                  "minimumFractionDigits": 6,
+                  "useGrouping": "never"
+                }
+              }
+            ],
+            "drawingInfo": {
+              "renderer": {
+                "authoringInfo": {
+                  "classificationMethod": "esriClassifyNaturalBreaks",
+                  "type": "classedColor"
+                },
+                "type": "classBreaks",
+                "classBreakInfos": [
+                  {
+                    "label": "2 - 108 personas/km2",
+                    "classMaxValue": 107.63,
+                    "symbol": {
+                      "type": "esriSFS",
+                      "color": [
+                        255,
+                        245,
+                        235,
+                        255
+                      ],
+                      "outline": {
+                        "type": "esriSLS",
+                        "color": [
+                          225,
+                          225,
+                          225,
+                          255
+                        ],
+                        "width": 0.75,
+                        "style": "esriSLSSolid"
+                      },
+                      "style": "esriSFSSolid"
+                    }
+                  },
+                  {
+                    "label": "> 108 - 308",
+                    "classMaxValue": 307.98,
+                    "symbol": {
+                      "type": "esriSFS",
+                      "color": [
+                        253,
+                        208,
+                        162,
+                        255
+                      ],
+                      "outline": {
+                        "type": "esriSLS",
+                        "color": [
+                          225,
+                          225,
+                          225,
+                          255
+                        ],
+                        "width": 0.75,
+                        "style": "esriSLSSolid"
+                      },
+                      "style": "esriSFSSolid"
+                    }
+                  },
+                  {
+                    "label": "> 308 - 566",
+                    "classMaxValue": 565.81,
+                    "symbol": {
+                      "type": "esriSFS",
+                      "color": [
+                        253,
+                        174,
+                        107,
+                        255
+                      ],
+                      "outline": {
+                        "type": "esriSLS",
+                        "color": [
+                          225,
+                          225,
+                          225,
+                          255
+                        ],
+                        "width": 0.75,
+                        "style": "esriSLSSolid"
+                      },
+                      "style": "esriSFSSolid"
+                    }
+                  },
+                  {
+                    "label": "> 566 - 1,084",
+                    "classMaxValue": 1083.53,
+                    "symbol": {
+                      "type": "esriSFS",
+                      "color": [
+                        241,
+                        105,
+                        19,
+                        255
+                      ],
+                      "outline": {
+                        "type": "esriSLS",
+                        "color": [
+                          225,
+                          225,
+                          225,
+                          255
+                        ],
+                        "width": 0.75,
+                        "style": "esriSLSSolid"
+                      },
+                      "style": "esriSFSSolid"
+                    }
+                  },
+                  {
+                    "label": "> 1,084 - 3,840",
+                    "classMaxValue": 3839.53,
+                    "symbol": {
+                      "type": "esriSFS",
+                      "color": [
+                        217,
+                        72,
+                        1,
+                        255
+                      ],
+                      "outline": {
+                        "type": "esriSLS",
+                        "color": [
+                          225,
+                          225,
+                          225,
+                          255
+                        ],
+                        "width": 0.75,
+                        "style": "esriSLSSolid"
+                      },
+                      "style": "esriSFSSolid"
+                    }
+                  }
+                ],
+                "field": "density",
+                "legendOptions": {
+                  "order": "ascendingValues"
+                },
+                "minValue": 1.98
+              }
+            }
+          },
+          "showLabels": true,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "fields",
+                "description": "",
+                "fieldInfos": [
+                  {
+                    "fieldFormat": {
+                      "type": "number",
+                      "maximumFractionDigits": 0,
+                      "useGrouping": "never"
+                    },
+                    "fieldName": "OBJECTID",
+                    "format": {
+                      "digitSeparator": false,
+                      "places": 0
+                    },
+                    "isEditable": false,
+                    "label": "OBJECTID",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "DPA_PARROQ",
+                    "isEditable": true,
+                    "label": "DPA_PARROQ",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "DPA_DESPAR",
+                    "isEditable": true,
+                    "label": "DPA_DESPAR",
+                    "visible": true
+                  },
+                  {
+                    "fieldFormat": {
+                      "type": "number",
+                      "useGrouping": "never"
+                    },
+                    "fieldName": "DPA_VALOR",
+                    "format": {
+                      "digitSeparator": false,
+                      "places": 2
+                    },
+                    "isEditable": true,
+                    "label": "DPA_VALOR",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "DPA_ANIO",
+                    "isEditable": true,
+                    "label": "DPA_ANIO",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "DPA_CANTON",
+                    "isEditable": true,
+                    "label": "DPA_CANTON",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "DPA_DESCAN",
+                    "isEditable": true,
+                    "label": "DPA_DESCAN",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "DPA_PROVIN",
+                    "isEditable": true,
+                    "label": "DPA_PROVIN",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "DPA_DESPRO",
+                    "isEditable": true,
+                    "label": "DPA_DESPRO",
+                    "visible": true
+                  },
+                  {
+                    "fieldFormat": {
+                      "type": "number",
+                      "maximumFractionDigits": 6,
+                      "minimumFractionDigits": 6,
+                      "useGrouping": "never"
+                    },
+                    "fieldName": "population",
+                    "format": {
+                      "digitSeparator": false,
+                      "places": 6
+                    },
+                    "isEditable": true,
+                    "label": "population",
+                    "visible": true
+                  },
+                  {
+                    "fieldFormat": {
+                      "type": "number",
+                      "maximumFractionDigits": 6,
+                      "minimumFractionDigits": 6,
+                      "useGrouping": "never"
+                    },
+                    "fieldName": "area_km2",
+                    "format": {
+                      "digitSeparator": false,
+                      "places": 6
+                    },
+                    "isEditable": true,
+                    "label": "area_km2",
+                    "visible": true
+                  },
+                  {
+                    "fieldFormat": {
+                      "type": "number",
+                      "maximumFractionDigits": 6,
+                      "minimumFractionDigits": 6,
+                      "useGrouping": "never"
+                    },
+                    "fieldName": "density",
+                    "format": {
+                      "digitSeparator": false,
+                      "places": 6
+                    },
+                    "isEditable": true,
+                    "label": "density",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "SymbolID",
+                    "isEditable": true,
+                    "label": "SymbolID",
+                    "visible": true
+                  },
+                  {
+                    "fieldFormat": {
+                      "type": "number",
+                      "maximumFractionDigits": 6,
+                      "minimumFractionDigits": 6,
+                      "useGrouping": "never"
+                    },
+                    "fieldName": "Shape__Length",
+                    "format": {
+                      "digitSeparator": false,
+                      "places": 6
+                    },
+                    "isEditable": false,
+                    "label": "SHAPE__Length",
+                    "visible": true
+                  },
+                  {
+                    "fieldFormat": {
+                      "type": "number",
+                      "maximumFractionDigits": 6,
+                      "minimumFractionDigits": 6,
+                      "useGrouping": "never"
+                    },
+                    "fieldName": "Shape__Area",
+                    "format": {
+                      "digitSeparator": false,
+                      "places": 6
+                    },
+                    "isEditable": false,
+                    "label": "SHAPE__Area",
+                    "visible": true
+                  }
+                ],
+                "title": ""
+              }
+            ],
+            "expressionInfos": [
+              {
+                "name": "displayExp",
+                "title": "Display Expression",
+                "expression": "$feature.DPA_PARROQ",
+                "returnType": "string"
+              }
+            ],
+            "fieldInfos": [
+              {
+                "fieldName": "OBJECTID",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 0
+                },
+                "isEditable": false,
+                "label": "OBJECTID",
+                "visible": true
+              },
+              {
+                "fieldName": "DPA_PARROQ",
+                "isEditable": true,
+                "label": "DPA_PARROQ",
+                "visible": true
+              },
+              {
+                "fieldName": "DPA_DESPAR",
+                "isEditable": true,
+                "label": "DPA_DESPAR",
+                "visible": true
+              },
+              {
+                "fieldName": "DPA_VALOR",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "DPA_VALOR",
+                "visible": true
+              },
+              {
+                "fieldName": "DPA_ANIO",
+                "isEditable": true,
+                "label": "DPA_ANIO",
+                "visible": true
+              },
+              {
+                "fieldName": "DPA_CANTON",
+                "isEditable": true,
+                "label": "DPA_CANTON",
+                "visible": true
+              },
+              {
+                "fieldName": "DPA_DESCAN",
+                "isEditable": true,
+                "label": "DPA_DESCAN",
+                "visible": true
+              },
+              {
+                "fieldName": "DPA_PROVIN",
+                "isEditable": true,
+                "label": "DPA_PROVIN",
+                "visible": true
+              },
+              {
+                "fieldName": "DPA_DESPRO",
+                "isEditable": true,
+                "label": "DPA_DESPRO",
+                "visible": true
+              },
+              {
+                "fieldName": "population",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 6
+                },
+                "isEditable": true,
+                "label": "population",
+                "visible": true
+              },
+              {
+                "fieldName": "area_km2",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 6
+                },
+                "isEditable": true,
+                "label": "area_km2",
+                "visible": true
+              },
+              {
+                "fieldName": "density",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 6
+                },
+                "isEditable": true,
+                "label": "density",
+                "visible": true
+              },
+              {
+                "fieldName": "SymbolID",
+                "isEditable": true,
+                "label": "SymbolID",
+                "visible": true
+              },
+              {
+                "fieldName": "Shape__Length",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 6
+                },
+                "isEditable": false,
+                "label": "SHAPE__Length",
+                "visible": true
+              },
+              {
+                "fieldName": "Shape__Area",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 6
+                },
+                "isEditable": false,
+                "label": "SHAPE__Area",
+                "visible": true
+              },
+              {
+                "fieldName": "expression/displayExp",
+                "isEditable": true,
+                "visible": false
+              }
+            ],
+            "showLastEditInfo": false,
+            "title": "{expression/displayExp}"
+          }
+        },
+        {
+          "id": "1a20e664150-layer-4",
+          "showLegend": false,
+          "disablePopup": true,
+          "title": "Cantones",
+          "url": "https://services3.arcgis.com/PYyU96woLS4j2PN8/arcgis/rest/services/Acequias_y_canales_de_riego_Tungurahua/FeatureServer/2",
+          "itemId": "d001e2f43a754588a21ab61d49c0cecc",
+          "layerType": "ArcGISFeatureLayer",
+          "layerDefinition": {
+            "fieldConfigurations": [
+              {
+                "name": "DPA_VALOR",
+                "fieldFormat": {
+                  "type": "number",
+                  "useGrouping": "never"
+                }
+              },
+              {
+                "alias": "SHAPE__Length",
+                "name": "Shape__Length",
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 6,
+                  "minimumFractionDigits": 6,
+                  "useGrouping": "never"
+                }
+              },
+              {
+                "alias": "SHAPE__Area",
+                "name": "Shape__Area",
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 6,
+                  "minimumFractionDigits": 6,
+                  "useGrouping": "never"
+                }
+              }
+            ],
+            "drawingInfo": {
+              "labelingInfo": [
+                {
+                  "labelExpression": "[DPA_DESCAN]",
+                  "labelExpressionInfo": {
+                    "expression": "$feature[\"DPA_DESCAN\"]"
+                  },
+                  "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+                  "repeatLabel": true,
+                  "symbol": {
+                    "type": "esriTS",
+                    "color": [
+                      247,
+                      247,
+                      247,
+                      255
+                    ],
+                    "font": {
+                      "family": "Josefin Sans Medium",
+                      "size": 6.75,
+                      "style": "italic"
+                    },
+                    "horizontalAlignment": "center",
+                    "kerning": true,
+                    "rotated": false,
+                    "text": "",
+                    "verticalAlignment": "baseline",
+                    "xoffset": 0,
+                    "yoffset": 0,
+                    "angle": 0
+                  }
+                }
+              ]
+            }
+          },
+          "showLabels": true,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "fields",
+                "description": "",
+                "fieldInfos": [
+                  {
+                    "fieldFormat": {
+                      "type": "number",
+                      "maximumFractionDigits": 0,
+                      "useGrouping": "never"
+                    },
+                    "fieldName": "OBJECTID",
+                    "format": {
+                      "digitSeparator": false,
+                      "places": 0
+                    },
+                    "isEditable": false,
+                    "label": "OBJECTID",
+                    "visible": true
+                  },
+                  {
+                    "fieldFormat": {
+                      "type": "number",
+                      "useGrouping": "never"
+                    },
+                    "fieldName": "DPA_VALOR",
+                    "format": {
+                      "digitSeparator": false,
+                      "places": 2
+                    },
+                    "isEditable": true,
+                    "label": "DPA_VALOR",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "DPA_ANIO",
+                    "isEditable": true,
+                    "label": "DPA_ANIO",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "DPA_CANTON",
+                    "isEditable": true,
+                    "label": "DPA_CANTON",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "DPA_DESCAN",
+                    "isEditable": true,
+                    "label": "DPA_DESCAN",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "DPA_PROVIN",
+                    "isEditable": true,
+                    "label": "DPA_PROVIN",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "DPA_DESPRO",
+                    "isEditable": true,
+                    "label": "DPA_DESPRO",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "SymbolID",
+                    "isEditable": true,
+                    "label": "SymbolID",
+                    "visible": true
+                  },
+                  {
+                    "fieldFormat": {
+                      "type": "number",
+                      "maximumFractionDigits": 6,
+                      "minimumFractionDigits": 6,
+                      "useGrouping": "never"
+                    },
+                    "fieldName": "Shape__Length",
+                    "format": {
+                      "digitSeparator": false,
+                      "places": 6
+                    },
+                    "isEditable": false,
+                    "label": "SHAPE__Length",
+                    "visible": true
+                  },
+                  {
+                    "fieldFormat": {
+                      "type": "number",
+                      "maximumFractionDigits": 6,
+                      "minimumFractionDigits": 6,
+                      "useGrouping": "never"
+                    },
+                    "fieldName": "Shape__Area",
+                    "format": {
+                      "digitSeparator": false,
+                      "places": 6
+                    },
+                    "isEditable": false,
+                    "label": "SHAPE__Area",
+                    "visible": true
+                  }
+                ],
+                "title": ""
+              }
+            ],
+            "expressionInfos": [
+              {
+                "name": "displayExp",
+                "title": "Display Expression",
+                "expression": "$feature.DPA_ANIO",
+                "returnType": "string"
+              }
+            ],
+            "fieldInfos": [
+              {
+                "fieldName": "OBJECTID",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 0
+                },
+                "isEditable": false,
+                "label": "OBJECTID",
+                "visible": true
+              },
+              {
+                "fieldName": "DPA_VALOR",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "DPA_VALOR",
+                "visible": true
+              },
+              {
+                "fieldName": "DPA_ANIO",
+                "isEditable": true,
+                "label": "DPA_ANIO",
+                "visible": true
+              },
+              {
+                "fieldName": "DPA_CANTON",
+                "isEditable": true,
+                "label": "DPA_CANTON",
+                "visible": true
+              },
+              {
+                "fieldName": "DPA_DESCAN",
+                "isEditable": true,
+                "label": "DPA_DESCAN",
+                "visible": true
+              },
+              {
+                "fieldName": "DPA_PROVIN",
+                "isEditable": true,
+                "label": "DPA_PROVIN",
+                "visible": true
+              },
+              {
+                "fieldName": "DPA_DESPRO",
+                "isEditable": true,
+                "label": "DPA_DESPRO",
+                "visible": true
+              },
+              {
+                "fieldName": "SymbolID",
+                "isEditable": true,
+                "label": "SymbolID",
+                "visible": true
+              },
+              {
+                "fieldName": "Shape__Length",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 6
+                },
+                "isEditable": false,
+                "label": "SHAPE__Length",
+                "visible": true
+              },
+              {
+                "fieldName": "Shape__Area",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 6
+                },
+                "isEditable": false,
+                "label": "SHAPE__Area",
+                "visible": true
+              },
+              {
+                "fieldName": "expression/displayExp",
+                "isEditable": true,
+                "visible": false
+              }
+            ],
+            "showLastEditInfo": false,
+            "title": "{expression/displayExp}"
+          }
+        },
+        {
+          "id": "1a20e664150-layer-5",
+          "title": "Zonas urbanas",
+          "url": "https://services3.arcgis.com/PYyU96woLS4j2PN8/arcgis/rest/services/Acequias_y_canales_de_riego_Tungurahua/FeatureServer/1",
+          "itemId": "d001e2f43a754588a21ab61d49c0cecc",
+          "layerType": "ArcGISFeatureLayer",
+          "layerDefinition": {
+            "fieldConfigurations": [
+              {
+                "name": "acc",
+                "fieldFormat": {
+                  "type": "number",
+                  "useGrouping": "never"
+                }
+              },
+              {
+                "alias": "SHAPE__Length",
+                "name": "Shape__Length",
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 6,
+                  "minimumFractionDigits": 6,
+                  "useGrouping": "never"
+                }
+              },
+              {
+                "alias": "SHAPE__Area",
+                "name": "Shape__Area",
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 6,
+                  "minimumFractionDigits": 6,
+                  "useGrouping": "never"
+                }
+              }
+            ]
+          },
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "fields",
+                "fieldInfos": [
+                  {
+                    "fieldFormat": {
+                      "type": "number",
+                      "maximumFractionDigits": 0,
+                      "useGrouping": "never"
+                    },
+                    "fieldName": "OBJECTID",
+                    "format": {
+                      "digitSeparator": false,
+                      "places": 0
+                    },
+                    "isEditable": false,
+                    "label": "OBJECTID",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "fcode",
+                    "isEditable": true,
+                    "label": "fcode",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "descripcio",
+                    "isEditable": true,
+                    "label": "descripcio",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "nam",
+                    "isEditable": true,
+                    "label": "nam",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "na2",
+                    "isEditable": true,
+                    "label": "na2",
+                    "visible": true
+                  },
+                  {
+                    "fieldFormat": {
+                      "type": "number",
+                      "maximumFractionDigits": 0,
+                      "useGrouping": "never"
+                    },
+                    "fieldName": "acc",
+                    "format": {
+                      "digitSeparator": false,
+                      "places": 0
+                    },
+                    "isEditable": true,
+                    "label": "acc",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "acc_desc",
+                    "isEditable": true,
+                    "label": "acc_desc",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "nute",
+                    "isEditable": true,
+                    "label": "nute",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "txt",
+                    "isEditable": true,
+                    "label": "txt",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "SymbolID",
+                    "isEditable": true,
+                    "label": "SymbolID",
+                    "visible": true
+                  },
+                  {
+                    "fieldFormat": {
+                      "type": "number",
+                      "maximumFractionDigits": 6,
+                      "useGrouping": "never"
+                    },
+                    "fieldName": "Shape__Length",
+                    "format": {
+                      "digitSeparator": false,
+                      "places": 6
+                    },
+                    "isEditable": false,
+                    "label": "SHAPE__Length",
+                    "visible": true
+                  },
+                  {
+                    "fieldFormat": {
+                      "type": "number",
+                      "maximumFractionDigits": 6,
+                      "useGrouping": "never"
+                    },
+                    "fieldName": "Shape__Area",
+                    "format": {
+                      "digitSeparator": false,
+                      "places": 6
+                    },
+                    "isEditable": false,
+                    "label": "SHAPE__Area",
+                    "visible": true
+                  }
+                ]
+              }
+            ],
+            "expressionInfos": [
+              {
+                "name": "displayExp",
+                "title": "Display Expression",
+                "expression": "$feature.fcode",
+                "returnType": "string"
+              }
+            ],
+            "fieldInfos": [
+              {
+                "fieldName": "OBJECTID",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 0
+                },
+                "isEditable": false,
+                "label": "OBJECTID",
+                "visible": true
+              },
+              {
+                "fieldName": "fcode",
+                "isEditable": true,
+                "label": "fcode",
+                "visible": true
+              },
+              {
+                "fieldName": "descripcio",
+                "isEditable": true,
+                "label": "descripcio",
+                "visible": true
+              },
+              {
+                "fieldName": "nam",
+                "isEditable": true,
+                "label": "nam",
+                "visible": true
+              },
+              {
+                "fieldName": "na2",
+                "isEditable": true,
+                "label": "na2",
+                "visible": true
+              },
+              {
+                "fieldName": "acc",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "acc",
+                "visible": true
+              },
+              {
+                "fieldName": "acc_desc",
+                "isEditable": true,
+                "label": "acc_desc",
+                "visible": true
+              },
+              {
+                "fieldName": "nute",
+                "isEditable": true,
+                "label": "nute",
+                "visible": true
+              },
+              {
+                "fieldName": "txt",
+                "isEditable": true,
+                "label": "txt",
+                "visible": true
+              },
+              {
+                "fieldName": "SymbolID",
+                "isEditable": true,
+                "label": "SymbolID",
+                "visible": true
+              },
+              {
+                "fieldName": "Shape__Length",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 6
+                },
+                "isEditable": false,
+                "label": "SHAPE__Length",
+                "visible": true
+              },
+              {
+                "fieldName": "Shape__Area",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 6
+                },
+                "isEditable": false,
+                "label": "SHAPE__Area",
+                "visible": true
+              }
+            ],
+            "showLastEditInfo": false,
+            "title": "{expression/displayExp}"
+          }
+        }
+      ],
+      "layerType": "GroupLayer"
+    },
+    {
+      "id": "1a20e9889e2-layer-63",
+      "title": "Acequias y canales",
+      "url": "https://services3.arcgis.com/PYyU96woLS4j2PN8/arcgis/rest/services/Acequias_y_canales_Tungurahua/FeatureServer/0",
+      "itemId": "ecc1a2fea5e845238ff81be0e13892d9",
+      "layerType": "ArcGISFeatureLayer",
+      "attributeTableInfo": {
+        "attributeTableElements": [
+          {
+            "type": "field",
+            "fieldName": "DESDE"
+          },
+          {
+            "type": "field",
+            "fieldName": "HASTA"
+          },
+          {
+            "type": "field",
+            "fieldName": "NOMBRE"
+          },
+          {
+            "type": "field",
+            "fieldName": "CODIGO"
+          },
+          {
+            "type": "field",
+            "fieldName": "DESCRIPCIO"
+          },
+          {
+            "type": "field",
+            "fieldName": "CONDUCCION"
+          },
+          {
+            "type": "field",
+            "fieldName": "LONGITUD_S"
+          },
+          {
+            "type": "field",
+            "fieldName": "LONGITUD"
+          },
+          {
+            "type": "field",
+            "fieldName": "ESTRUCTURA"
+          },
+          {
+            "type": "field",
+            "fieldName": "MATERIAL"
+          },
+          {
+            "type": "field",
+            "fieldName": "PROTECCION"
+          },
+          {
+            "type": "field",
+            "fieldName": "ESTADO"
+          },
+          {
+            "type": "field",
+            "fieldName": "FUNCIONAMI"
+          },
+          {
+            "type": "field",
+            "fieldName": "B_m"
+          },
+          {
+            "type": "field",
+            "fieldName": "b_m1"
+          },
+          {
+            "type": "field",
+            "fieldName": "h_m"
+          },
+          {
+            "type": "field",
+            "fieldName": "e_m"
+          },
+          {
+            "type": "field",
+            "fieldName": "d_m"
+          },
+          {
+            "type": "field",
+            "fieldName": "REQUERIMIE"
+          },
+          {
+            "type": "field",
+            "fieldName": "ESTRUCTU_1"
+          },
+          {
+            "type": "field",
+            "fieldName": "LEYENDA"
+          },
+          {
+            "type": "field",
+            "fieldName": "DPA_CANTON"
+          },
+          {
+            "type": "field",
+            "fieldName": "DPA_DESCAN"
+          },
+          {
+            "type": "field",
+            "fieldName": "DPA_PARROQ"
+          },
+          {
+            "type": "field",
+            "fieldName": "DPA_DESPAR"
+          },
+          {
+            "type": "field",
+            "fieldName": "Shape__Length"
+          },
+          {
+            "type": "field",
+            "fieldName": "esritask_type"
+          },
+          {
+            "type": "field",
+            "fieldName": "esritask_assignee"
+          },
+          {
+            "type": "field",
+            "fieldName": "esritask_status"
+          },
+          {
+            "type": "field",
+            "fieldName": "esritask_priority"
+          },
+          {
+            "type": "field",
+            "fieldName": "esritask_duedate"
+          },
+          {
+            "type": "field",
+            "fieldName": "esritask_description"
+          },
+          {
+            "type": "field",
+            "fieldName": "esritask_notes"
+          },
+          {
+            "type": "attachment",
+            "displayType": "auto"
+          }
+        ],
+        "orderByFields": []
+      },
+      "layerDefinition": {
+        "fieldConfigurations": [
+          {
+            "name": "LONGITUD_S",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "LONGITUD",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 6,
+              "minimumFractionDigits": 6,
+              "useGrouping": "never"
+            }
+          },
+          {
+            "alias": "SHAPE__Length",
+            "name": "Shape__Length",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 6,
+              "minimumFractionDigits": 6,
+              "useGrouping": "never"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "authoringInfo": {
+              "colorRamp": {
+                "type": "multipart",
+                "colorRamps": [
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      252,
+                      187,
+                      246,
+                      255
+                    ],
+                    "toColor": [
+                      252,
+                      187,
+                      246,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      188,
+                      252,
+                      182,
+                      255
+                    ],
+                    "toColor": [
+                      188,
+                      252,
+                      182,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      252,
+                      216,
+                      182,
+                      255
+                    ],
+                    "toColor": [
+                      252,
+                      216,
+                      182,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      192,
+                      232,
+                      252,
+                      255
+                    ],
+                    "toColor": [
+                      192,
+                      232,
+                      252,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      252,
+                      184,
+                      193,
+                      255
+                    ],
+                    "toColor": [
+                      252,
+                      184,
+                      193,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      187,
+                      189,
+                      252,
+                      255
+                    ],
+                    "toColor": [
+                      187,
+                      189,
+                      252,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      215,
+                      252,
+                      230,
+                      255
+                    ],
+                    "toColor": [
+                      215,
+                      252,
+                      230,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      248,
+                      252,
+                      184,
+                      255
+                    ],
+                    "toColor": [
+                      248,
+                      252,
+                      184,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      235,
+                      215,
+                      252,
+                      255
+                    ],
+                    "toColor": [
+                      235,
+                      215,
+                      252,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      252,
+                      215,
+                      227,
+                      255
+                    ],
+                    "toColor": [
+                      252,
+                      215,
+                      227,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      252,
+                      245,
+                      204,
+                      255
+                    ],
+                    "toColor": [
+                      252,
+                      245,
+                      204,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      182,
+                      252,
+                      252,
+                      255
+                    ],
+                    "toColor": [
+                      182,
+                      252,
+                      252,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      182,
+                      252,
+                      203,
+                      255
+                    ],
+                    "toColor": [
+                      182,
+                      252,
+                      203,
+                      255
+                    ]
+                  }
+                ]
+              }
+            },
+            "type": "uniqueValue",
+            "field1": "LEYENDA",
+            "fieldDelimiter": ",",
+            "uniqueValueGroups": [
+              {
+                "heading": "LEYENDA",
+                "classes": [
+                  {
+                    "description": "Acueducto",
+                    "label": "Acueducto",
+                    "symbol": {
+                      "type": "CIMSymbolReference",
+                      "symbol": {
+                        "type": "CIMLineSymbol",
+                        "symbolLayers": [
+                          {
+                            "type": "CIMSolidStroke",
+                            "enable": true,
+                            "capStyle": "Round",
+                            "joinStyle": "Round",
+                            "lineStyle3D": "Strip",
+                            "miterLimit": 10,
+                            "width": 3,
+                            "height3D": 1,
+                            "anchor3D": "Center",
+                            "color": [
+                              0,
+                              92,
+                              230,
+                              255
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    "values": [
+                      [
+                        "Acueducto"
+                      ]
+                    ]
+                  },
+                  {
+                    "description": "Alcantarilla",
+                    "label": "Alcantarilla",
+                    "symbol": {
+                      "type": "CIMSymbolReference",
+                      "symbol": {
+                        "type": "CIMLineSymbol",
+                        "effects": [
+                          {
+                            "type": "CIMGeometricEffectAddControlPoints",
+                            "angleTolerance": 120
+                          }
+                        ],
+                        "symbolLayers": [
+                          {
+                            "type": "CIMSolidStroke",
+                            "effects": [
+                              {
+                                "type": "CIMGeometricEffectDashes",
+                                "dashTemplate": [
+                                  5,
+                                  2
+                                ],
+                                "lineDashEnding": "HalfPattern",
+                                "controlPointEnding": "HalfPattern"
+                              }
+                            ],
+                            "enable": true,
+                            "capStyle": "Butt",
+                            "joinStyle": "Round",
+                            "lineStyle3D": "Strip",
+                            "miterLimit": 10,
+                            "width": 1.1,
+                            "height3D": 1,
+                            "anchor3D": "Center",
+                            "color": [
+                              102,
+                              153,
+                              205,
+                              255
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    "values": [
+                      [
+                        "Alcantarilla"
+                      ]
+                    ]
+                  },
+                  {
+                    "description": "Canal",
+                    "label": "Canal",
+                    "symbol": {
+                      "type": "CIMSymbolReference",
+                      "symbol": {
+                        "type": "CIMLineSymbol",
+                        "symbolLayers": [
+                          {
+                            "type": "CIMSolidStroke",
+                            "effects": [
+                              {
+                                "type": "CIMGeometricEffectDashes",
+                                "dashTemplate": [
+                                  5,
+                                  3
+                                ],
+                                "lineDashEnding": "NoConstraint",
+                                "controlPointEnding": "NoConstraint"
+                              }
+                            ],
+                            "enable": true,
+                            "capStyle": "Round",
+                            "joinStyle": "Round",
+                            "lineStyle3D": "Strip",
+                            "miterLimit": 10,
+                            "width": 1,
+                            "height3D": 1,
+                            "anchor3D": "Center",
+                            "color": [
+                              0,
+                              197,
+                              255,
+                              255
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    "values": [
+                      [
+                        "Canal"
+                      ]
+                    ]
+                  },
+                  {
+                    "description": "Sifón",
+                    "label": "Sifón",
+                    "symbol": {
+                      "type": "CIMSymbolReference",
+                      "symbol": {
+                        "type": "CIMLineSymbol",
+                        "symbolLayers": [
+                          {
+                            "type": "CIMSolidStroke",
+                            "enable": true,
+                            "capStyle": "Round",
+                            "joinStyle": "Round",
+                            "lineStyle3D": "Strip",
+                            "miterLimit": 10,
+                            "width": 1,
+                            "height3D": 1,
+                            "anchor3D": "Center",
+                            "color": [
+                              0,
+                              38,
+                              115,
+                              255
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    "values": [
+                      [
+                        "Sifón"
+                      ]
+                    ]
+                  },
+                  {
+                    "description": "Tubería",
+                    "label": "Tubería",
+                    "symbol": {
+                      "type": "CIMSymbolReference",
+                      "symbol": {
+                        "type": "CIMLineSymbol",
+                        "symbolLayers": [
+                          {
+                            "type": "CIMSolidStroke",
+                            "enable": true,
+                            "capStyle": "Butt",
+                            "joinStyle": "Round",
+                            "lineStyle3D": "Tube",
+                            "miterLimit": 10,
+                            "width": 1.5,
+                            "closeCaps3D": true,
+                            "height3D": 1,
+                            "anchor3D": "Center",
+                            "color": [
+                              0,
+                              76,
+                              115,
+                              255
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    "values": [
+                      [
+                        "Tubería"
+                      ]
+                    ]
+                  },
+                  {
+                    "description": "Túnel",
+                    "label": "Túnel",
+                    "symbol": {
+                      "type": "CIMSymbolReference",
+                      "symbol": {
+                        "type": "CIMLineSymbol",
+                        "symbolLayers": [
+                          {
+                            "type": "CIMSolidStroke",
+                            "effects": [
+                              {
+                                "type": "CIMGeometricEffectDashes",
+                                "dashTemplate": [
+                                  8,
+                                  4,
+                                  4,
+                                  4,
+                                  4,
+                                  4
+                                ],
+                                "lineDashEnding": "NoConstraint",
+                                "controlPointEnding": "NoConstraint"
+                              }
+                            ],
+                            "enable": true,
+                            "capStyle": "Butt",
+                            "joinStyle": "Round",
+                            "lineStyle3D": "Strip",
+                            "miterLimit": 10,
+                            "width": 2,
+                            "height3D": 1,
+                            "anchor3D": "Center",
+                            "color": [
+                              115,
+                              76,
+                              0,
+                              255
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    "values": [
+                      [
+                        "Túnel"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ],
+            "uniqueValueInfos": [
+              {
+                "description": "Acueducto",
+                "label": "Acueducto",
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMLineSymbol",
+                    "symbolLayers": [
+                      {
+                        "type": "CIMSolidStroke",
+                        "enable": true,
+                        "capStyle": "Round",
+                        "joinStyle": "Round",
+                        "lineStyle3D": "Strip",
+                        "miterLimit": 10,
+                        "width": 3,
+                        "height3D": 1,
+                        "anchor3D": "Center",
+                        "color": [
+                          0,
+                          92,
+                          230,
+                          255
+                        ]
+                      }
+                    ]
+                  }
+                },
+                "value": "Acueducto"
+              },
+              {
+                "description": "Alcantarilla",
+                "label": "Alcantarilla",
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMLineSymbol",
+                    "effects": [
+                      {
+                        "type": "CIMGeometricEffectAddControlPoints",
+                        "angleTolerance": 120
+                      }
+                    ],
+                    "symbolLayers": [
+                      {
+                        "type": "CIMSolidStroke",
+                        "effects": [
+                          {
+                            "type": "CIMGeometricEffectDashes",
+                            "dashTemplate": [
+                              5,
+                              2
+                            ],
+                            "lineDashEnding": "HalfPattern",
+                            "controlPointEnding": "HalfPattern"
+                          }
+                        ],
+                        "enable": true,
+                        "capStyle": "Butt",
+                        "joinStyle": "Round",
+                        "lineStyle3D": "Strip",
+                        "miterLimit": 10,
+                        "width": 1.1,
+                        "height3D": 1,
+                        "anchor3D": "Center",
+                        "color": [
+                          102,
+                          153,
+                          205,
+                          255
+                        ]
+                      }
+                    ]
+                  }
+                },
+                "value": "Alcantarilla"
+              },
+              {
+                "description": "Canal",
+                "label": "Canal",
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMLineSymbol",
+                    "symbolLayers": [
+                      {
+                        "type": "CIMSolidStroke",
+                        "effects": [
+                          {
+                            "type": "CIMGeometricEffectDashes",
+                            "dashTemplate": [
+                              5,
+                              3
+                            ],
+                            "lineDashEnding": "NoConstraint",
+                            "controlPointEnding": "NoConstraint"
+                          }
+                        ],
+                        "enable": true,
+                        "capStyle": "Round",
+                        "joinStyle": "Round",
+                        "lineStyle3D": "Strip",
+                        "miterLimit": 10,
+                        "width": 1,
+                        "height3D": 1,
+                        "anchor3D": "Center",
+                        "color": [
+                          0,
+                          197,
+                          255,
+                          255
+                        ]
+                      }
+                    ]
+                  }
+                },
+                "value": "Canal"
+              },
+              {
+                "description": "Sifón",
+                "label": "Sifón",
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMLineSymbol",
+                    "symbolLayers": [
+                      {
+                        "type": "CIMSolidStroke",
+                        "enable": true,
+                        "capStyle": "Round",
+                        "joinStyle": "Round",
+                        "lineStyle3D": "Strip",
+                        "miterLimit": 10,
+                        "width": 1,
+                        "height3D": 1,
+                        "anchor3D": "Center",
+                        "color": [
+                          0,
+                          38,
+                          115,
+                          255
+                        ]
+                      }
+                    ]
+                  }
+                },
+                "value": "Sifón"
+              },
+              {
+                "description": "Tubería",
+                "label": "Tubería",
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMLineSymbol",
+                    "symbolLayers": [
+                      {
+                        "type": "CIMSolidStroke",
+                        "enable": true,
+                        "capStyle": "Butt",
+                        "joinStyle": "Round",
+                        "lineStyle3D": "Tube",
+                        "miterLimit": 10,
+                        "width": 1.5,
+                        "closeCaps3D": true,
+                        "height3D": 1,
+                        "anchor3D": "Center",
+                        "color": [
+                          0,
+                          76,
+                          115,
+                          255
+                        ]
+                      }
+                    ]
+                  }
+                },
+                "value": "Tubería"
+              },
+              {
+                "description": "Túnel",
+                "label": "Túnel",
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMLineSymbol",
+                    "symbolLayers": [
+                      {
+                        "type": "CIMSolidStroke",
+                        "effects": [
+                          {
+                            "type": "CIMGeometricEffectDashes",
+                            "dashTemplate": [
+                              8,
+                              4,
+                              4,
+                              4,
+                              4,
+                              4
+                            ],
+                            "lineDashEnding": "NoConstraint",
+                            "controlPointEnding": "NoConstraint"
+                          }
+                        ],
+                        "enable": true,
+                        "capStyle": "Butt",
+                        "joinStyle": "Round",
+                        "lineStyle3D": "Strip",
+                        "miterLimit": 10,
+                        "width": 2,
+                        "height3D": 1,
+                        "anchor3D": "Center",
+                        "color": [
+                          115,
+                          76,
+                          0,
+                          255
+                        ]
+                      }
+                    ]
+                  }
+                },
+                "value": "Túnel"
+              }
+            ]
+          }
+        }
+      },
+      "formInfo": {
+        "formElements": [
+          {
+            "label": "Nombre",
+            "type": "field",
+            "editableExpression": "expr/system/false",
+            "fieldName": "NOMBRE",
+            "inputType": {
+              "type": "text-box",
+              "maxLength": 150,
+              "minLength": 0
+            }
+          },
+          {
+            "label": "Código",
+            "type": "field",
+            "editableExpression": "expr/system/false",
+            "fieldName": "CODIGO",
+            "inputType": {
+              "type": "text-box",
+              "maxLength": 20,
+              "minLength": 0
+            }
+          },
+          {
+            "label": "Descripción",
+            "type": "field",
+            "editableExpression": "expr/system/true",
+            "fieldName": "DESCRIPCIO",
+            "inputType": {
+              "type": "text-box",
+              "maxLength": 150,
+              "minLength": 0
+            }
+          },
+          {
+            "label": "Características constructivas",
+            "type": "group",
+            "formElements": [
+              {
+                "label": "Estructura",
+                "type": "field",
+                "editableExpression": "expr/system/false",
+                "fieldName": "ESTRUCTURA",
+                "inputType": {
+                  "type": "text-box",
+                  "maxLength": 254,
+                  "minLength": 0
+                }
+              },
+              {
+                "label": "Estructura complementaria",
+                "type": "field",
+                "editableExpression": "expr/system/false",
+                "fieldName": "ESTRUCTU_1",
+                "inputType": {
+                  "type": "text-box",
+                  "maxLength": 254,
+                  "minLength": 0
+                }
+              },
+              {
+                "label": "Tipo de conducción",
+                "type": "field",
+                "editableExpression": "expr/system/false",
+                "fieldName": "CONDUCCION",
+                "inputType": {
+                  "type": "text-box",
+                  "maxLength": 15,
+                  "minLength": 0
+                }
+              },
+              {
+                "label": "Material",
+                "type": "field",
+                "editableExpression": "expr/system/false",
+                "fieldName": "MATERIAL",
+                "inputType": {
+                  "type": "text-box",
+                  "maxLength": 254,
+                  "minLength": 0
+                }
+              },
+              {
+                "label": "Protección",
+                "type": "field",
+                "editableExpression": "expr/system/true",
+                "fieldName": "PROTECCION",
+                "inputType": {
+                  "type": "text-box",
+                  "maxLength": 254,
+                  "minLength": 0
+                }
+              }
+            ],
+            "initialState": "expanded"
+          },
+          {
+            "label": "Estado y operación",
+            "type": "group",
+            "formElements": [
+              {
+                "label": "Estado",
+                "type": "field",
+                "editableExpression": "expr/system/true",
+                "fieldName": "ESTADO",
+                "inputType": {
+                  "type": "text-box",
+                  "maxLength": 254,
+                  "minLength": 0
+                }
+              },
+              {
+                "label": "Funcionamiento",
+                "type": "field",
+                "editableExpression": "expr/system/true",
+                "fieldName": "FUNCIONAMI",
+                "inputType": {
+                  "type": "text-box",
+                  "maxLength": 254,
+                  "minLength": 0
+                }
+              },
+              {
+                "label": "Requerimiento",
+                "type": "field",
+                "editableExpression": "expr/system/true",
+                "fieldName": "REQUERIMIE",
+                "inputType": {
+                  "type": "text-box",
+                  "maxLength": 254,
+                  "minLength": 0
+                }
+              },
+              {
+                "label": "Fotografía",
+                "type": "attachment",
+                "allowUserRename": true,
+                "attachmentKeyword": "fotografía",
+                "displayFilename": false,
+                "editableExpression": "expr/system/true",
+                "filenameExpression": "StandardizeFilename(`${$formElement.attachmentKeyword}_${Text(Now(), \"YMMDDHHmmss\")}`)",
+                "inputType": {
+                  "type": "image",
+                  "inputMethod": "any",
+                  "maxImageSize": 1280
+                },
+                "maxAttachmentCount": 1,
+                "useOriginalFilename": true
+              }
+            ],
+            "initialState": "expanded"
+          },
+          {
+            "label": "Dimensiones",
+            "type": "group",
+            "formElements": [
+              {
+                "label": "Ancho superior",
+                "type": "field",
+                "editableExpression": "expr/system/true",
+                "fieldName": "B_m",
+                "inputType": {
+                  "type": "text-box",
+                  "maxLength": 254,
+                  "minLength": 0
+                }
+              },
+              {
+                "label": " Ancho de fondo",
+                "type": "field",
+                "editableExpression": "expr/system/true",
+                "fieldName": "b_m1",
+                "inputType": {
+                  "type": "text-box",
+                  "maxLength": 254,
+                  "minLength": 0
+                }
+              },
+              {
+                "label": " Altura",
+                "type": "field",
+                "editableExpression": "expr/system/true",
+                "fieldName": "h_m",
+                "inputType": {
+                  "type": "text-box",
+                  "maxLength": 254,
+                  "minLength": 0
+                }
+              },
+              {
+                "label": "Espesor",
+                "type": "field",
+                "editableExpression": "expr/system/true",
+                "fieldName": "e_m",
+                "inputType": {
+                  "type": "text-box",
+                  "maxLength": 254,
+                  "minLength": 0
+                }
+              },
+              {
+                "label": "Tirante",
+                "type": "field",
+                "editableExpression": "expr/system/true",
+                "fieldName": "d_m",
+                "inputType": {
+                  "type": "text-box",
+                  "maxLength": 254,
+                  "minLength": 0
+                }
+              },
+              {
+                "label": "Estado de tarea",
+                "type": "field",
+                "editableExpression": "expr/system/true",
+                "fieldName": "esritask_status",
+                "inputType": {
+                  "type": "combo-box",
+                  "noValueOptionLabel": "No hay ningún valor",
+                  "showNoValueOption": true
+                }
+              },
+              {
+                "label": "Asignación de tarea",
+                "type": "field",
+                "editableExpression": "expr/system/true",
+                "fieldName": "esritask_assignee",
+                "inputType": {
+                  "type": "combo-box",
+                  "noValueOptionLabel": "No hay ningún valor",
+                  "showNoValueOption": true
+                }
+              }
+            ],
+            "initialState": "expanded"
+          }
+        ],
+        "expressionInfos": [
+          {
+            "expression": "true",
+            "name": "expr/system/true",
+            "returnType": "boolean",
+            "title": "True"
+          },
+          {
+            "expression": "false",
+            "name": "expr/system/false",
+            "returnType": "boolean",
+            "title": "False"
+          }
+        ],
+        "supportsAttachmentElements": true,
+        "title": "Acequias y canales"
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "attachments",
+            "description": "",
+            "displayType": "auto",
+            "title": ""
+          },
+          {
+            "type": "text",
+            "text": "<div style='color:#1f2d3d; font-family:Arial,Helvetica,sans-serif; max-width:400px;'><div style='background-color:#004183; border-radius:10px 10px 0 0; padding:14px 16px 12px;'><figure style='width:100%;'><table style='border-collapse:collapse;'><tbody><tr><td><div style='color:#8EC9F0; font-size:11px; letter-spacing:1px; text-transform:uppercase;'><strong>💧 Sistema de riego · {LEYENDA}</strong></div><div style='color:#ffffff; font-size:19px; line-height:1.25; margin-top:4px;'><strong>{NOMBRE}</strong></div></td><td style='text-align:right; width:90px;'><span style='background-color:#FED64B; color:#004183; font-size:11px;'><span style='border-radius:12px; display:inline-block; padding:4px 9px;'><strong>{CODIGO}</strong></span></span></td></tr></tbody></table></figure><figure style='width:100%;'><table style='background-color:#0B5AA8; border-collapse:collapse; border-radius:8px; margin-top:10px;'><tbody><tr><td style='padding:7px 10px; width:45%;'><div style='color:#8EC9F0; font-size:10px; text-transform:uppercase;'>Desde</div><div style='color:#ffffff; font-size:13px;'><strong>{DESDE}</strong></div></td><td style='color:#FED64B; font-size:18px; text-align:center; width:10%;'><strong>➜</strong></td><td style='padding:7px 10px; text-align:right; width:45%;'><div style='color:#8EC9F0; font-size:10px; text-transform:uppercase;'>Hasta</div><div style='color:#ffffff; font-size:13px;'><strong>{HASTA}</strong></div></td></tr></tbody></table></figure></div><figure style='width:100%;'><table style='background-color:#EAF4FC; border-collapse:collapse;'><tbody><tr><td style='padding:10px 6px 10px 14px; width:34%;'><div style='color:#5A6B7D; font-size:10px; text-transform:uppercase;'>Longitud</div><div style='color:#004183; font-size:20px;'><strong>{expression/longitud}</strong></div><div style='color:#5A6B7D; font-size:10px;'>Long. S: {LONGITUD_S}</div></td><td style='padding:10px 6px; width:33%;'><div style='color:#5A6B7D; font-size:10px; margin-bottom:4px; text-transform:uppercase;'>Estado</div><p><span style='background-color:{expression/color-estado}; color:#ffffff; font-size:12px;'><span style='border-radius:12px; display:inline-block; padding:4px 10px;'><strong>{ESTADO}</strong></span></span></p></td><td style='padding:10px 14px 10px 6px; width:33%;'><div style='color:#5A6B7D; font-size:10px; margin-bottom:4px; text-transform:uppercase;'>Funcionamiento</div><p><span style='background-color:{expression/color-func}; color:#ffffff; font-size:12px;'><span style='border-radius:12px; display:inline-block; padding:4px 10px;'><strong>{FUNCIONAMI}</strong></span></span></p><div style='color:#5A6B7D; font-size:10px; margin-top:3px;'>{FUNCIONAMI_1}</div></td></tr></tbody></table></figure><div style='background-color:#ffffff; border-bottom-style:solid; border-color:#D6E3F0; border-left-style:solid; border-radius:0 0 10px 10px; border-right-style:solid; border-top-style:none; border-width:1px; padding:12px 14px;'><div style='border-left:3px solid #00A3E0; color:#3B4A5A; font-size:12px; line-height:1.45; margin-bottom:12px; padding-left:9px;'>{DESCRIPCIO}</div><div style='color:#004183; font-size:11px; letter-spacing:1px; margin-bottom:6px; text-transform:uppercase;'><strong>🛠 Características</strong></div><figure style='width:100%;'><table style='border-collapse:collapse; font-size:12px; margin-bottom:12px;'><tbody><tr style='background-color:#F5F8FB;'><td style='color:#5A6B7D; padding:5px 8px; width:45%;'>Conducción</td><td style='padding:5px 8px;'><strong>{CONDUCCION}</strong></td></tr><tr><td style='color:#5A6B7D; padding:5px 8px;'>Estructura</td><td style='padding:5px 8px;'><strong>{ESTRUCTURA}</strong></td></tr><tr style='background-color:#F5F8FB;'><td style='color:#5A6B7D; padding:5px 8px;'>Estructura complementaria</td><td style='padding:5px 8px;'><strong>{ESTRUCTU_1}</strong></td></tr><tr><td style='color:#5A6B7D; padding:5px 8px;'>Material</td><td style='padding:5px 8px;'><strong>{MATERIAL}</strong></td></tr><tr style='background-color:#F5F8FB;'><td style='color:#5A6B7D; padding:5px 8px;'>Protección</td><td style='padding:5px 8px;'><strong>{PROTECCION}</strong></td></tr></tbody></table></figure><div style='color:#004183; font-size:11px; letter-spacing:1px; margin-bottom:6px; text-transform:uppercase;'><strong>📏 Dimensiones de la sección (m)</strong></div><figure style='width:100%;'><table style='border-collapse:separate; border-spacing:4px; margin-bottom:10px; text-align:center;'><tbody><tr><td style='background-color:#004183; border-radius:8px; height:44px; overflow:hidden; padding:6px 2px; width:20%;'><div style='color:#8EC9F0; font-size:10px;'>B</div><div style='color:#ffffff; font-size:14px; height:18px; line-height:18px; overflow:hidden;'><strong>{B_m}</strong></div></td><td style='background-color:#004183; border-radius:8px; height:44px; overflow:hidden; padding:6px 2px; width:20%;'><div style='color:#8EC9F0; font-size:10px;'>b</div><div style='color:#ffffff; font-size:14px; height:18px; line-height:18px; overflow:hidden;'><strong>{b_m1}</strong></div></td><td style='background-color:#004183; border-radius:8px; height:44px; overflow:hidden; padding:6px 2px; width:20%;'><div style='color:#8EC9F0; font-size:10px;'>h</div><div style='color:#ffffff; font-size:14px; height:18px; line-height:18px; overflow:hidden;'><strong>{h_m}</strong></div></td><td style='background-color:#004183; border-radius:8px; height:44px; overflow:hidden; padding:6px 2px; width:20%;'><div style='color:#8EC9F0; font-size:10px;'>e</div><div style='color:#ffffff; font-size:14px; height:18px; line-height:18px; overflow:hidden;'><strong>{e_m}</strong></div></td><td style='background-color:#004183; border-radius:8px; height:44px; overflow:hidden; padding:6px 2px; width:20%;'><div style='color:#8EC9F0; font-size:10px;'>d</div><div style='color:#ffffff; font-size:14px; height:18px; line-height:18px; overflow:hidden;'><strong>{d_m}</strong></div></td></tr></tbody></table></figure><figure style='width:100%;'><table style='border-collapse:separate; border-spacing:0 6px; font-size:12px;'><tbody><tr><td style='background-color:#FFF6D6; border-radius:8px; padding:8px 10px;'><div style='color:#9A7400; font-size:10px; text-transform:uppercase;'><strong>⚠ Requerimiento</strong></div><div style='color:#1f2d3d; margin-top:2px;'><strong>{REQUERIMIE}</strong></div></td></tr><tr><td style='background-color:#E7F5EA; border-radius:8px; padding:8px 10px;'><div style='color:#2E7D3A; font-size:10px; text-transform:uppercase;'><strong>👥 Beneficiarios</strong></div><div style='color:#1f2d3d; margin-top:2px;'><strong>{Beneficiario}</strong></div></td></tr></tbody></table></figure><div style='border-radius:8px; border:1px dashed #9DB4CC; margin-top:8px; padding:8px 10px;'><div style='color:#004183; font-size:10px; letter-spacing:1px; margin-bottom:5px; text-transform:uppercase;'><strong>📋 Tarea de campo</strong></div><figure style='width:100%;'><table style='border-collapse:collapse; font-size:12px;'><tbody><tr><td style='color:#5A6B7D; padding:2px 0; width:35%;'>&nbsp;</td><td style='padding:2px 0;'>&nbsp;</td></tr><tr><td style='color:#5A6B7D; padding:2px 0;'>Asignado a&nbsp;</td><td style='padding:2px 0;'><strong>{esritask_assignee}</strong></td></tr><tr><td style='color:#5A6B7D; padding:2px 0;'>Estado</td><td style='padding:2px 0;'><span><strong>{esritask_status}</strong></span><strong>&nbsp;</strong></td></tr></tbody></table></figure></div></div></div>"
+          }
+        ],
+        "showAttachments": true,
+        "description": "<div style='color:#1f2d3d; font-family:Arial,Helvetica,sans-serif; max-width:400px;'><div style='background-color:#004183; border-radius:10px 10px 0 0; padding:14px 16px 12px;'><figure style='width:100%;'><table style='border-collapse:collapse;'><tbody><tr><td><div style='color:#8EC9F0; font-size:11px; letter-spacing:1px; text-transform:uppercase;'><strong>💧 Sistema de riego · {LEYENDA}</strong></div><div style='color:#ffffff; font-size:19px; line-height:1.25; margin-top:4px;'><strong>{NOMBRE}</strong></div></td><td style='text-align:right; width:90px;'><span style='background-color:#FED64B; color:#004183; font-size:11px;'><span style='border-radius:12px; display:inline-block; padding:4px 9px;'><strong>{CODIGO}</strong></span></span></td></tr></tbody></table></figure><figure style='width:100%;'><table style='background-color:#0B5AA8; border-collapse:collapse; border-radius:8px; margin-top:10px;'><tbody><tr><td style='padding:7px 10px; width:45%;'><div style='color:#8EC9F0; font-size:10px; text-transform:uppercase;'>Desde</div><div style='color:#ffffff; font-size:13px;'><strong>{DESDE}</strong></div></td><td style='color:#FED64B; font-size:18px; text-align:center; width:10%;'><strong>➜</strong></td><td style='padding:7px 10px; text-align:right; width:45%;'><div style='color:#8EC9F0; font-size:10px; text-transform:uppercase;'>Hasta</div><div style='color:#ffffff; font-size:13px;'><strong>{HASTA}</strong></div></td></tr></tbody></table></figure></div><figure style='width:100%;'><table style='background-color:#EAF4FC; border-collapse:collapse;'><tbody><tr><td style='padding:10px 6px 10px 14px; width:34%;'><div style='color:#5A6B7D; font-size:10px; text-transform:uppercase;'>Longitud</div><div style='color:#004183; font-size:20px;'><strong>{expression/longitud}</strong></div><div style='color:#5A6B7D; font-size:10px;'>Long. S: {LONGITUD_S}</div></td><td style='padding:10px 6px; width:33%;'><div style='color:#5A6B7D; font-size:10px; margin-bottom:4px; text-transform:uppercase;'>Estado</div><p><span style='background-color:{expression/color-estado}; color:#ffffff; font-size:12px;'><span style='border-radius:12px; display:inline-block; padding:4px 10px;'><strong>{ESTADO}</strong></span></span></p></td><td style='padding:10px 14px 10px 6px; width:33%;'><div style='color:#5A6B7D; font-size:10px; margin-bottom:4px; text-transform:uppercase;'>Funcionamiento</div><p><span style='background-color:{expression/color-func}; color:#ffffff; font-size:12px;'><span style='border-radius:12px; display:inline-block; padding:4px 10px;'><strong>{FUNCIONAMI}</strong></span></span></p><div style='color:#5A6B7D; font-size:10px; margin-top:3px;'>{FUNCIONAMI_1}</div></td></tr></tbody></table></figure><div style='background-color:#ffffff; border-bottom-style:solid; border-color:#D6E3F0; border-left-style:solid; border-radius:0 0 10px 10px; border-right-style:solid; border-top-style:none; border-width:1px; padding:12px 14px;'><div style='border-left:3px solid #00A3E0; color:#3B4A5A; font-size:12px; line-height:1.45; margin-bottom:12px; padding-left:9px;'>{DESCRIPCIO}</div><div style='color:#004183; font-size:11px; letter-spacing:1px; margin-bottom:6px; text-transform:uppercase;'><strong>🛠 Características</strong></div><figure style='width:100%;'><table style='border-collapse:collapse; font-size:12px; margin-bottom:12px;'><tbody><tr style='background-color:#F5F8FB;'><td style='color:#5A6B7D; padding:5px 8px; width:45%;'>Conducción</td><td style='padding:5px 8px;'><strong>{CONDUCCION}</strong></td></tr><tr><td style='color:#5A6B7D; padding:5px 8px;'>Estructura</td><td style='padding:5px 8px;'><strong>{ESTRUCTURA}</strong></td></tr><tr style='background-color:#F5F8FB;'><td style='color:#5A6B7D; padding:5px 8px;'>Estructura complementaria</td><td style='padding:5px 8px;'><strong>{ESTRUCTU_1}</strong></td></tr><tr><td style='color:#5A6B7D; padding:5px 8px;'>Material</td><td style='padding:5px 8px;'><strong>{MATERIAL}</strong></td></tr><tr style='background-color:#F5F8FB;'><td style='color:#5A6B7D; padding:5px 8px;'>Protección</td><td style='padding:5px 8px;'><strong>{PROTECCION}</strong></td></tr></tbody></table></figure><div style='color:#004183; font-size:11px; letter-spacing:1px; margin-bottom:6px; text-transform:uppercase;'><strong>📏 Dimensiones de la sección (m)</strong></div><figure style='width:100%;'><table style='border-collapse:separate; border-spacing:4px; margin-bottom:10px; text-align:center;'><tbody><tr><td style='background-color:#004183; border-radius:8px; height:44px; overflow:hidden; padding:6px 2px; width:20%;'><div style='color:#8EC9F0; font-size:10px;'>B</div><div style='color:#ffffff; font-size:14px; height:18px; line-height:18px; overflow:hidden;'><strong>{B_m}</strong></div></td><td style='background-color:#004183; border-radius:8px; height:44px; overflow:hidden; padding:6px 2px; width:20%;'><div style='color:#8EC9F0; font-size:10px;'>b</div><div style='color:#ffffff; font-size:14px; height:18px; line-height:18px; overflow:hidden;'><strong>{b_m1}</strong></div></td><td style='background-color:#004183; border-radius:8px; height:44px; overflow:hidden; padding:6px 2px; width:20%;'><div style='color:#8EC9F0; font-size:10px;'>h</div><div style='color:#ffffff; font-size:14px; height:18px; line-height:18px; overflow:hidden;'><strong>{h_m}</strong></div></td><td style='background-color:#004183; border-radius:8px; height:44px; overflow:hidden; padding:6px 2px; width:20%;'><div style='color:#8EC9F0; font-size:10px;'>e</div><div style='color:#ffffff; font-size:14px; height:18px; line-height:18px; overflow:hidden;'><strong>{e_m}</strong></div></td><td style='background-color:#004183; border-radius:8px; height:44px; overflow:hidden; padding:6px 2px; width:20%;'><div style='color:#8EC9F0; font-size:10px;'>d</div><div style='color:#ffffff; font-size:14px; height:18px; line-height:18px; overflow:hidden;'><strong>{d_m}</strong></div></td></tr></tbody></table></figure><figure style='width:100%;'><table style='border-collapse:separate; border-spacing:0 6px; font-size:12px;'><tbody><tr><td style='background-color:#FFF6D6; border-radius:8px; padding:8px 10px;'><div style='color:#9A7400; font-size:10px; text-transform:uppercase;'><strong>⚠ Requerimiento</strong></div><div style='color:#1f2d3d; margin-top:2px;'><strong>{REQUERIMIE}</strong></div></td></tr><tr><td style='background-color:#E7F5EA; border-radius:8px; padding:8px 10px;'><div style='color:#2E7D3A; font-size:10px; text-transform:uppercase;'><strong>👥 Beneficiarios</strong></div><div style='color:#1f2d3d; margin-top:2px;'><strong>{Beneficiario}</strong></div></td></tr></tbody></table></figure><div style='border-radius:8px; border:1px dashed #9DB4CC; margin-top:8px; padding:8px 10px;'><div style='color:#004183; font-size:10px; letter-spacing:1px; margin-bottom:5px; text-transform:uppercase;'><strong>📋 Tarea de campo</strong></div><figure style='width:100%;'><table style='border-collapse:collapse; font-size:12px;'><tbody><tr><td style='color:#5A6B7D; padding:2px 0; width:35%;'>&nbsp;</td><td style='padding:2px 0;'>&nbsp;</td></tr><tr><td style='color:#5A6B7D; padding:2px 0;'>Asignado a&nbsp;</td><td style='padding:2px 0;'><strong>{esritask_assignee}</strong></td></tr><tr><td style='color:#5A6B7D; padding:2px 0;'>Estado</td><td style='padding:2px 0;'><span><strong>{esritask_status}</strong></span><strong>&nbsp;</strong></td></tr></tbody></table></figure></div></div></div>",
+        "fieldInfos": [
+          {
+            "fieldName": "OBJECTID",
+            "isEditable": false,
+            "label": "OBJECTID",
+            "visible": false
+          },
+          {
+            "fieldName": "DESDE",
+            "isEditable": false,
+            "label": "DESDE",
+            "visible": false
+          },
+          {
+            "fieldName": "HASTA",
+            "isEditable": false,
+            "label": "HASTA",
+            "visible": false
+          },
+          {
+            "fieldName": "NOMBRE",
+            "isEditable": false,
+            "label": "NOMBRE",
+            "visible": false
+          },
+          {
+            "fieldName": "CODIGO",
+            "isEditable": false,
+            "label": "CODIGO",
+            "visible": false
+          },
+          {
+            "fieldName": "DESCRIPCIO",
+            "isEditable": false,
+            "label": "DESCRIPCIO",
+            "visible": false
+          },
+          {
+            "fieldName": "CONDUCCION",
+            "isEditable": false,
+            "label": "CONDUCCION",
+            "visible": false
+          },
+          {
+            "fieldName": "LONGITUD_S",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": false,
+            "label": "LONGITUD_S",
+            "visible": false
+          },
+          {
+            "fieldName": "LONGITUD",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "LONGITUD",
+            "visible": false
+          },
+          {
+            "fieldName": "ESTRUCTURA",
+            "isEditable": false,
+            "label": "ESTRUCTURA",
+            "visible": false
+          },
+          {
+            "fieldName": "MATERIAL",
+            "isEditable": false,
+            "label": "MATERIAL",
+            "visible": false
+          },
+          {
+            "fieldName": "PROTECCION",
+            "isEditable": false,
+            "label": "PROTECCION",
+            "visible": false
+          },
+          {
+            "fieldName": "ESTADO",
+            "isEditable": false,
+            "label": "ESTADO",
+            "visible": false
+          },
+          {
+            "fieldName": "FUNCIONAMI",
+            "isEditable": false,
+            "label": "FUNCIONAMI",
+            "visible": false
+          },
+          {
+            "fieldName": "B_m",
+            "isEditable": false,
+            "label": "B_m",
+            "visible": false
+          },
+          {
+            "fieldName": "b_m1",
+            "isEditable": false,
+            "label": "b_m1",
+            "visible": false
+          },
+          {
+            "fieldName": "h_m",
+            "isEditable": false,
+            "label": "h_m",
+            "visible": false
+          },
+          {
+            "fieldName": "e_m",
+            "isEditable": false,
+            "label": "e_m",
+            "visible": false
+          },
+          {
+            "fieldName": "d_m",
+            "isEditable": false,
+            "label": "d_m",
+            "visible": false
+          },
+          {
+            "fieldName": "REQUERIMIE",
+            "isEditable": false,
+            "label": "REQUERIMIE",
+            "visible": false
+          },
+          {
+            "fieldName": "ESTRUCTU_1",
+            "isEditable": false,
+            "label": "ESTRUCTU_1",
+            "visible": false
+          },
+          {
+            "fieldName": "LEYENDA",
+            "isEditable": false,
+            "label": "LEYENDA",
+            "visible": false
+          },
+          {
+            "fieldName": "DPA_CANTON",
+            "isEditable": false,
+            "label": "DPA_CANTON",
+            "visible": false
+          },
+          {
+            "fieldName": "DPA_DESCAN",
+            "isEditable": false,
+            "label": "DPA_DESCAN",
+            "visible": false
+          },
+          {
+            "fieldName": "DPA_PARROQ",
+            "isEditable": false,
+            "label": "DPA_PARROQ",
+            "visible": false
+          },
+          {
+            "fieldName": "DPA_DESPAR",
+            "isEditable": false,
+            "label": "DPA_DESPAR",
+            "visible": false
+          },
+          {
+            "fieldName": "Shape__Length",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "SHAPE__Length",
+            "visible": false
+          },
+          {
+            "fieldName": "GlobalId",
+            "isEditable": false,
+            "label": "GlobalId",
+            "visible": false
+          },
+          {
+            "fieldName": "esritask_type",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": false,
+            "label": "Tipo de tarea",
+            "visible": false
+          },
+          {
+            "fieldName": "esritask_assignee",
+            "isEditable": false,
+            "label": "Beneficiario",
+            "visible": true
+          },
+          {
+            "fieldName": "esritask_status",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": false,
+            "label": "Estado",
+            "visible": true
+          },
+          {
+            "fieldName": "esritask_priority",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": false,
+            "label": "Prioridad",
+            "visible": true
+          },
+          {
+            "fieldName": "esritask_duedate",
+            "format": {
+              "dateFormat": "shortDate",
+              "digitSeparator": false
+            },
+            "isEditable": false,
+            "label": "Fecha de vencimiento",
+            "visible": true
+          },
+          {
+            "fieldName": "esritask_description",
+            "isEditable": false,
+            "label": "Descripción",
+            "visible": true
+          },
+          {
+            "fieldName": "esritask_notes",
+            "isEditable": false,
+            "label": "Notas",
+            "visible": true
+          }
+        ],
+        "showLastEditInfo": false,
+        "title": "{esritask_type}"
+      }
+    }
+  ],
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "World_Imagery_2017",
+        "showLegend": false,
+        "opacity": 1,
+        "title": "Imágenes del mundo",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "visibility": true,
+        "layerType": "ArcGISTiledMapServiceLayer"
+      }
+    ],
+    "title": "Imágenes"
+  },
+  "authoringApp": "ArcGIS API for JavaScript",
+  "authoringAppVersion": "5.1",
+  "spatialReference": {
+    "latestWkid": 3857,
+    "wkid": 102100,
+    "falseM": -100000,
+    "falseX": -20037700,
+    "falseY": -30241100,
+    "falseZ": -100000,
+    "mTolerance": 0.001,
+    "mUnits": 10000,
+    "xyTolerance": 0.001,
+    "xyUnits": 10000,
+    "zTolerance": 0.001,
+    "zUnits": 10000
+  },
+  "timeZone": "system",
+  "version": "2.37",
+  "initialState": {
+    "viewpoint": {
+      "targetGeometry": {
+        "spatialReference": {
+          "latestWkid": 3857,
+          "wkid": 102100,
+          "falseM": -100000,
+          "falseX": -20037700,
+          "falseY": -30241100,
+          "falseZ": -100000,
+          "mTolerance": 0.001,
+          "mUnits": 10000,
+          "xyTolerance": 0.001,
+          "xyUnits": 10000,
+          "zTolerance": 0.001,
+          "zUnits": 10000
+        },
+        "xmin": -8758278.480801187,
+        "ymin": -151346.5317358196,
+        "xmax": -8726786.425147738,
+        "ymax": -120160.2241955097
+      }
+    }
+  }
+}
