@@ -1,11 +1,11 @@
 {
   "kind": "arcgis-nova-deployable-app",
   "version": "0.1",
-  "generatedAt": "2026-12-16T21:51:38.772Z",
-  "title": "Monitoreo climático de Manabí",
+  "generatedAt": "2026-12-14T14:58:24.592Z",
+  "title": "Ayuda humanitaria · Manabí",
   "authMode": "oauth",
   "entry": "index.html",
-  "sourceAppPath": "outputs/apps/2026-12-16T21-50-06-c17ab20a-e582-4332-971c-ab1d3b2e831a/index.html",
+  "sourceAppPath": "outputs/apps/2026-12-14T14-52-54-adbb7e1c-4fe0-4d08-874a-d766d07c2118/index.html",
   "files": {
     "app": "app.json",
     "map": "map.json",
@@ -13,6 +13,6 @@
     "auth": "standalone-auth.js"
   },
   "portalUrl": "https://glxecuador.maps.arcgis.com",
-  "appId": "J3StPSf7oRb8sEG9",
+  "appId": "nfH0tRClnRVvOZik",
   "deploymentUrl": "https://karlameza.github.io/asignaciones-de-cuadrillas-acequias-y-canales-de-riego/"
 }
