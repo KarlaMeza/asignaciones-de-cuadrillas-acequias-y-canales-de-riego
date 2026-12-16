@@ -9,40 +9,20 @@
     <link rel="stylesheet" href="./app.css" />
     <style id="app-design">
 :root[data-design] .calcite-mode-light {
-  --calcite-color-background: #f4f2ed;
-  --calcite-color-foreground-1: #fbfaf6;
-  --calcite-color-foreground-2: #eae7e0;
-  --calcite-color-text-1: #1c1915;
-  --calcite-color-text-2: #5d574f;
-  --calcite-color-border-1: #d5d0c6;
-  --calcite-color-brand: #b85400;
-  --calcite-color-brand-hover: #974500;
-  --calcite-color-brand-press: #763600;
-  --calcite-color-status-info: #1f6fb5;
-  --calcite-color-foreground-3: color-mix(in srgb, var(--calcite-color-foreground-2) 95%, var(--calcite-color-text-1));
-  --calcite-color-text-3: color-mix(in srgb, var(--calcite-color-text-2) 85%, var(--calcite-color-foreground-1));
-  --calcite-color-border-2: color-mix(in srgb, var(--calcite-color-border-1) 75%, var(--calcite-color-foreground-1));
-  --calcite-color-border-3: color-mix(in srgb, var(--calcite-color-border-1) 50%, var(--calcite-color-foreground-1));
-  --calcite-color-border-input: color-mix(in srgb, var(--calcite-color-border-1) 60%, var(--calcite-color-text-1));
-}
-:root[data-design] .calcite-mode-dark {
-  --calcite-color-background: #000000;
-  --calcite-color-foreground-1: #0d0d0d;
-  --calcite-color-foreground-2: #171717;
-  --calcite-color-text-1: #f5f5f5;
-  --calcite-color-text-2: #c6c6c6;
-  --calcite-color-border-1: #343434;
-  --calcite-color-brand: #f59e0b;
-  --calcite-color-brand-hover: #fbbf24;
-  --calcite-color-brand-press: #d97706;
-  --calcite-color-text-inverse: #171717;
-  --calcite-color-status-success: #3fb950;
-  --calcite-color-status-warning: #f59e0b;
-  --calcite-color-status-danger: #f85149;
-  --calcite-color-status-info: #38bdf8;
-  --app-chrome: #0d0d0d;
-  --app-chrome-text: #f5f5f5;
-  --app-chrome-accent: #f59e0b;
+  --calcite-color-background: #eef6ff;
+  --calcite-color-foreground-1: #ffffff;
+  --calcite-color-foreground-2: #f6faff;
+  --calcite-color-text-1: #0b1f33;
+  --calcite-color-text-2: #47627c;
+  --calcite-color-border-1: #aec6dc;
+  --calcite-color-brand: #166ea9;
+  --calcite-color-brand-hover: #0d82c5;
+  --calcite-color-brand-press: #075387;
+  --calcite-color-text-inverse: #ffffff;
+  --calcite-color-status-info: #166ea9;
+  --app-chrome: #0b2e4f;
+  --app-chrome-text: #ffffff;
+  --app-chrome-accent: #65b8ed;
   --calcite-color-foreground-3: color-mix(in srgb, var(--calcite-color-foreground-2) 95%, var(--calcite-color-text-1));
   --calcite-color-text-3: color-mix(in srgb, var(--calcite-color-text-2) 85%, var(--calcite-color-foreground-1));
   --calcite-color-border-2: color-mix(in srgb, var(--calcite-color-border-1) 75%, var(--calcite-color-foreground-1));
@@ -54,34 +34,31 @@
   --app-header-figure: var(--app-chrome-accent);
   --app-header-link: var(--app-chrome-text);
 }
-:root[data-design] {
-  --app-font: "Segoe UI", "Helvetica Neue", Arial, "Microsoft YaHei", "PingFang SC", sans-serif;
-  --app-heading-size: 19px;
-  --app-gap: 12px;
-  --app-pad: 16px;
-  --app-radius: 12px;
-  --app-overlay-opacity: 0.94;
-  --app-overlay-blur: 12px;
-  --app-control-radius: 6px;
-  --app-block-pad: 16px;
-  --app-type-scale: 1.1538;
-}
-:root[data-design] .app-block {
-  --calcite-font-line-height-relative-snug: 1.45;
-}
-:root[data-design] body {
-  --calcite-font-family: "Segoe UI", "Helvetica Neue", Arial, "Microsoft YaHei", "PingFang SC", sans-serif;
-  font-size: 15px;
-  line-height: 1.45;
-}
-:root[data-design] #app-title {
-  font-size: min(26px, 8vw);
-  font-weight: 650;
-  letter-spacing: -0.03em;
-}
-:root[data-design] .app-region-title,
-:root[data-design] .app-block-title {
-  font-size: 19px;
+:root[data-design] .calcite-mode-dark {
+  --calcite-color-background: #061426;
+  --calcite-color-foreground-1: #0b2038;
+  --calcite-color-foreground-2: #102a47;
+  --calcite-color-text-1: #e8f1ff;
+  --calcite-color-text-2: #a9c2e0;
+  --calcite-color-border-1: #244666;
+  --calcite-color-brand: #3b9fe8;
+  --calcite-color-brand-hover: #68b8f0;
+  --calcite-color-brand-press: #1d78bd;
+  --calcite-color-text-inverse: #061426;
+  --calcite-color-status-info: #3b9fe8;
+  --app-chrome: #061426;
+  --app-chrome-text: #e8f1ff;
+  --app-chrome-accent: #3b9fe8;
+  --calcite-color-foreground-3: color-mix(in srgb, var(--calcite-color-foreground-2) 95%, var(--calcite-color-text-1));
+  --calcite-color-text-3: color-mix(in srgb, var(--calcite-color-text-2) 85%, var(--calcite-color-foreground-1));
+  --calcite-color-border-2: color-mix(in srgb, var(--calcite-color-border-1) 75%, var(--calcite-color-foreground-1));
+  --calcite-color-border-3: color-mix(in srgb, var(--calcite-color-border-1) 50%, var(--calcite-color-foreground-1));
+  --calcite-color-border-input: color-mix(in srgb, var(--calcite-color-border-1) 60%, var(--calcite-color-text-1));
+  --app-chrome-muted: color-mix(in srgb, var(--app-chrome-text) 76%, var(--app-chrome));
+  --app-chrome-border: color-mix(in srgb, var(--app-chrome-text) 24%, var(--app-chrome));
+  --app-chrome-block: transparent;
+  --app-header-figure: var(--app-chrome-accent);
+  --app-header-link: var(--app-chrome-text);
 }
 :root[data-design] body {
   --app-main-pad: 0px;
@@ -91,13 +68,31 @@
   --app-panel-edge: 0px;
   --app-view-radius: 0px;
   --app-view-edge: 0px;
+  --app-rest-shadow: 0 1px 2px rgb(0 0 0 / 0.06), 0 14px 28px -18px rgb(0 0 0 / 0.28);
   --app-figure-color: var(--app-accent);
 }
-:root[data-design] .app-block-value,
-:root[data-design] .app-block-chart-value,
-:root[data-design] .app-gauge-percent {
-  font-family: "Cascadia Mono", Consolas, "SF Mono", Menlo, "DejaVu Sans Mono", monospace;
+:root[data-design] .app-block-value {
+  font-size: max(2.25rem, calc(var(--app-heading-size, 0px) + 16px));
   letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+:root[data-design] .app-region-header .app-block-value {
+  font-size: max(1.6rem, calc(var(--app-heading-size, 0px) + 8px));
+}
+    </style>
+    <style id="app-element-styles">
+#app-title {
+  font-size: 22px !important;
+  white-space: nowrap !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+}
+[data-block-id="encabezado-clima"] {
+  font-size: 12px !important;
+  line-height: 1.25 !important;
+  white-space: nowrap !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
 }
     </style>
   </head>
